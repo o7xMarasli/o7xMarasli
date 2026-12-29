@@ -1,22 +1,19 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Maraşlı (o7xMarasli), masaüstü uygulamaları geliştiricisi">
+<img src="assets/header.svg" width="100%" alt="Maraşlı: bağımsız geliştirici">
 
 <br><br>
 
-<a href="https://github.com/o7xMarasli/ausymusic-releases"><img src="assets/ausy.svg" width="49%" alt="Ausy Music: Windows için ücretsiz müzik uygulaması"></a>
-<a href="https://github.com/o7xMarasli/clearway-releases"><img src="assets/clearway.svg" width="49%" alt="Clearway: engelli sitelere tek dokunuşla erişim"></a>
+<a href="https://github.com/o7xMarasli/ausymusic-releases"><img src="assets/ausy.svg" width="100%" alt="Ausy Music: Windows için ücretsiz müzik uygulaması"></a>
 
-<a href="https://o7xmarasli.github.io/ausymusic-releases/">Web sitesi</a> ·
-<a href="https://github.com/o7xMarasli/ausymusic-releases/releases/latest">Ausy Music indir</a> ·
-<a href="https://github.com/o7xMarasli/clearway-releases/releases/latest/download/Clearway-Setup.exe">Clearway indir</a>
+<br>
 
-<br><br>
-
-<a href="https://o7xmarasli.github.io/ausymusic-releases/"><img src="assets/ausy-home.webp" width="90%" alt="Ausy Music ana ekranı"></a>
+<a href="https://github.com/o7xMarasli/clearway-releases"><img src="assets/clearway.svg" width="100%" alt="Clearway: engelli sitelere tek dokunuşla erişim"></a>
 
 <br><br>
 
-<sub><i>I build free desktop apps for Windows: a music player and a tool for reaching blocked sites.</i></sub>
+<a href="https://o7xmarasli.github.io/ausymusic-releases/"><img src="assets/btn-web.svg" height="44" alt="Web sitesi"></a>&nbsp;
+<a href="https://github.com/o7xMarasli/ausymusic-releases/releases/latest"><img src="assets/btn-ausy.svg" height="44" alt="Ausy Music indir"></a>&nbsp;
+<a href="https://github.com/o7xMarasli/clearway-releases/releases/latest/download/Clearway-Setup.exe"><img src="assets/btn-clear.svg" height="44" alt="Clearway indir"></a>
 
 </div>
