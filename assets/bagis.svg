@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="150" viewBox="0 0 1100 150" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect width="1100" height="150" rx="22"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12131a"/><stop offset="1" stop-color="#08090c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9bc82" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#d9bc82" stop-opacity=".45"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f3e3bd"/><stop offset="1" stop-color="#c9a45c"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#d9bc82" stop-opacity=".22"/><stop offset="1" stop-color="#d9bc82" stop-opacity="0"/></radialGradient>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".06"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="1100" height="150" fill="url(#bg)"/><rect width="1100" height="150" fill="url(#d)"/><circle cx="100" cy="75" r="260" fill="url(#g)"><animate attributeName="cx" values="100;180;100" dur="11s" repeatCount="indefinite"/></circle><circle cx="92" cy="75" r="36" fill="none" stroke="#d9bc82"/><text x="92" y="87" font-size="34" fill="#f3e3bd" text-anchor="middle">♥</text><text x="156" y="66" font-size="13" fill="#d9bc82" letter-spacing="5" font-weight="600">İLK BAĞIŞ</text><text x="154" y="106" font-size="32" fill="#fff" font-weight="700">ömerinyoooo</text><text x="1040" y="92" font-size="44" fill="url(#gold)" text-anchor="end" font-weight="800">600 TL</text></g>
+<rect x=".75" y=".75" width="1098.5" height="148.5" rx="21.25" fill="none" stroke="url(#edge)" stroke-width="1.2"/></svg>
