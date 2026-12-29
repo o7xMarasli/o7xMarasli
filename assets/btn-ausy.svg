@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="230" height="52" viewBox="0 0 230 52" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
-<defs><clipPath id="c"><rect width="230" height="52" rx="26"/></clipPath>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12131a"/><stop offset="1" stop-color="#08090c"/></linearGradient>
-<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9bc82" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset=".7" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#d9bc82" stop-opacity=".45"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f3e3bd"/><stop offset="1" stop-color="#c9a45c"/></linearGradient>
-<radialGradient id="g"><stop stop-color="#d9bc82" stop-opacity=".22"/><stop offset="1" stop-color="#d9bc82" stop-opacity="0"/></radialGradient>
-<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".06"/></pattern></defs>
-<g clip-path="url(#c)"><rect width="230" height="52" fill="url(#bg)"/><rect width="230" height="52" fill="url(#d)"/><text x="115.0" y="32" font-size="16" fill="#f3e3bd" text-anchor="middle" font-weight="600">Ausy Music indir  ↗</text></g>
-<rect x=".75" y=".75" width="228.5" height="50.5" rx="25.25" fill="none" stroke="url(#edge)" stroke-width="1.2"/></svg>

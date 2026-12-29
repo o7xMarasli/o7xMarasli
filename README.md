@@ -1,19 +1,19 @@
-<div align="center">
+# Maraşlı
 
-<img src="assets/header.svg" width="100%" alt="Maraşlı: bağımsız geliştirici">
+## Hakkımda
 
-<br><br>
+Windows için ücretsiz uygulamalar geliştiriyorum.
+*Living silently by code's rhythm.*
 
-<a href="https://github.com/o7xMarasli/ausymusic-releases"><img src="assets/ausy.svg" width="100%" alt="Ausy Music: Windows için ücretsiz müzik uygulaması"></a>
+## Uygulamalarım
 
-<br>
+| | Uygulama | Ne yapar? | |
+|:-:|:--|:--|:-:|
+| <img src="assets/ausy.png" width="40" alt=""> | **[Ausy Music](https://github.com/o7xMarasli/ausymusic-releases)** | Senkron sözlü, arkadaşlarla birlikte dinlemeli müzik uygulaması | [İndir](https://github.com/o7xMarasli/ausymusic-releases/releases/latest) |
+| <img src="assets/clearway.png" width="40" alt=""> | **[Clearway](https://github.com/o7xMarasli/clearway-releases)** | Engelli sitelere tek dokunuşla erişim | [İndir](https://github.com/o7xMarasli/clearway-releases/releases/latest/download/Clearway-Setup.exe) |
 
-<a href="https://github.com/o7xMarasli/clearway-releases"><img src="assets/clearway.svg" width="100%" alt="Clearway: engelli sitelere tek dokunuşla erişim"></a>
+## Bağışlar 💛
 
-<br><br>
-
-<a href="https://o7xmarasli.github.io/ausymusic-releases/"><img src="assets/btn-web.svg" height="44" alt="Web sitesi"></a>&nbsp;
-<a href="https://github.com/o7xMarasli/ausymusic-releases/releases/latest"><img src="assets/btn-ausy.svg" height="44" alt="Ausy Music indir"></a>&nbsp;
-<a href="https://github.com/o7xMarasli/clearway-releases/releases/latest/download/Clearway-Setup.exe"><img src="assets/btn-clear.svg" height="44" alt="Clearway indir"></a>
-
-</div>
+| Bağışçı | Miktar | |
+|:--|--:|:--|
+| **ömerinyoooo** | 600 TL | 🥇 İlk bağış |
